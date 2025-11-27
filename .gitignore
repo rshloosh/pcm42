@@ -1,0 +1,26 @@
+# Build artifacts
+Builds/MacOSX/build/
+*.o
+*.d
+*.dia
+*.a
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# JUCE builds
+*.vst3
+*.component
+*.aax
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
+

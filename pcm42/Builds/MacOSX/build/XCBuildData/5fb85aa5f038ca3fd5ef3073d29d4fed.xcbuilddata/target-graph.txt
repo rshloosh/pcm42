@@ -1,0 +1,6 @@
+Target dependency graph (3 targets)
+Target 'PCM42 Delay - VST3' in project 'PCM42 Delay'
+➜ Explicit dependency on target 'PCM42 Delay - Shared Code' in project 'PCM42 Delay'
+➜ Explicit dependency on target 'PCM42 Delay - VST3 Manifest Helper' in project 'PCM42 Delay'
+Target 'PCM42 Delay - VST3 Manifest Helper' in project 'PCM42 Delay' (no dependencies)
+Target 'PCM42 Delay - Shared Code' in project 'PCM42 Delay' (no dependencies)
